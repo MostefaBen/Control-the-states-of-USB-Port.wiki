@@ -4,7 +4,7 @@
 # Installation and Usage
 
     1. Install C compiler
-    2. Import the _Control the states of USB Port_ project
+    2. Import _Control the states of USB Port_ project
     3. Run this project
 
 
